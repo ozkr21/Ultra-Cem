@@ -1,0 +1,6 @@
+{
+  "name": "Plataforma de Obra Sostenible UltraCem",
+  "description": "Calculadora inteligente de materiales, motor de huella de carbono, y asistente técnico interactivo 'Vanesa Sostenible' para constructores y asesores de UltraCem.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
